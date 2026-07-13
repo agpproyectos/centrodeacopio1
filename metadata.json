@@ -1,0 +1,6 @@
+{
+  "name": "La Consolación Acopio",
+  "description": "Sistema de control de inventarios para el Centro de Acopio Nuestra Señora de la Consolación - Caracas",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

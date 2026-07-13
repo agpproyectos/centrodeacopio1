@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center group scaled to fit in 66dp safe zone (approx center 54, 54) -->
+    <group
+        android:translateX="27"
+        android:translateY="27">
+        <!-- Secure outer shipping crate/box -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M8,12 C8,9.79 9.79,8 12,8 H42 C44.21,8 46,9.79 46,12 V42 C46,44.21 44.21,46 42,46 H12 C9.79,46 8,44.21 8,42 Z" />
+        
+        <!-- Inner shadow / accent overlay -->
+        <path
+            android:fillColor="#E5E9F0"
+            android:pathData="M12,10 H42 C43.1,10 44,10.9 44,12 V42 C44,43.1 43.1,44 42,44 H12 C10.9,44 10,43.1 10,42 V12 C10,10.9 10.9,10 12,10 Z" />
+
+        <!-- Cardboard box flaps details (isometric lines) -->
+        <path
+            android:strokeColor="#A3BE8C"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round"
+            android:pathData="M10,12 L27,25 L44,12" />
+        <path
+            android:strokeColor="#A3BE8C"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round"
+            android:pathData="M27,25 V44" />
+
+        <!-- Medical Relief Cross (Bold Red) -->
+        <path
+            android:fillColor="#BF616A"
+            android:pathData="M24,14 H30 V20 H36 V26 H30 V32 H24 V26 H18 V20 H24 Z" />
+
+        <!-- Packaging tape / seal detail (horizontal band) -->
+        <path
+            android:fillColor="#D8DEE9"
+            android:pathData="M21,38 H33 V42 H21 Z" />
+    </group>
+</vector>
